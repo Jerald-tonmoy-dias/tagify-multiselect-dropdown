@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en" dir="">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Multiselect Dropdown</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="multi-select-wrapper" id="custom-multiselect">
+      <div class="multi-select-input" tabindex="0">
+        <!-- Selected tags will appear here -->
+        <input type="text" placeholder="Select options..." readonly />
+        <span class="multi-select-clear" title="Clear All">×</span>
+      </div>
+      <div class="multi-select-dropdown">
+        <div class="option">
+          <label><input type="checkbox" value="Option 1" /> Option 1</label>
+        </div>
+        <div class="option">
+          <label><input type="checkbox" value="Option 2" /> Option 2</label>
+        </div>
+        <div class="option">
+          <label><input type="checkbox" value="Option 3" /> Option 3</label>
+        </div>
+        <div class="option">
+          <label><input type="checkbox" value="Option 4" /> Option 4</label>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        MultiSelectDropdown.initAll();
+        // MultiSelectDropdown.init(".multi-select");
+      });
+    </script>
+  </body>
+</html>

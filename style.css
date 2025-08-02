@@ -1,0 +1,94 @@
+/* Multi-select Dropdown CSS */
+.multi-select-wrapper {
+  position: relative;
+  max-width: 400px;
+  font-family: Arial, sans-serif;
+}
+
+.multi-select-input {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background-color: #fff;
+  cursor: pointer;
+  min-height: 44px;
+}
+
+.multi-select-input:focus-within {
+  border-color: #007bff;
+}
+
+.multi-select-input input {
+  border: none;
+  outline: none;
+  flex-grow: 1;
+  font-size: 14px;
+  padding: 4px 6px;
+  background: transparent;
+  cursor: pointer;
+}
+
+.multi-select-input .tag {
+  background: #007bff;
+  color: #fff;
+  padding: 3px 8px;
+  border-radius: 12px;
+  margin: 2px 4px 2px 0;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+}
+
+.multi-select-input .tag .remove-tag {
+  margin-left: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.multi-select-clear {
+  margin-left: auto;
+  font-size: 16px;
+  color: #aaa;
+  cursor: pointer;
+  padding: 0 5px;
+}
+
+.multi-select-dropdown {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  max-height: 250px;
+  overflow-y: auto;
+  z-index: 100;
+  display: none;
+}
+
+.multi-select-dropdown.open {
+  display: block;
+}
+
+.multi-select-dropdown .option {
+  padding: 10px 12px;
+  border-bottom: 1px solid #eee;
+  cursor: pointer;
+}
+
+.multi-select-dropdown .option:last-child {
+  border-bottom: none;
+}
+
+.multi-select-dropdown .option:hover {
+  background: #f1f1f1;
+}
+
+.multi-select-dropdown input[type="checkbox"] {
+  margin-right: 8px;
+}
